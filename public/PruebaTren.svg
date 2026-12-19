@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke-width="4">
+  <style>
+    .tren-linea { stroke: #1E293B; }
+    .tren-luz { fill: #1E293B; }
+    @media (prefers-color-scheme: dark) {
+      .tren-linea { stroke: #F8FAFC; }
+      .tren-luz { fill: #F8FAFC; }
+    }
+  </style>
+
+  <!-- Cuerpo principal del tren -->
+  <rect class="tren-linea" x="16" y="8" width="32" height="40" rx="8" />
+  
+  <!-- Línea divisoria de cabina -->
+  <line class="tren-linea" x1="16" y1="36" x2="48" y2="36" />
+  
+  <!-- Ventanas -->
+  <rect class="tren-linea" x="22" y="16" width="7" height="12" rx="1.5" />
+  <rect class="tren-linea" x="35" y="16" width="7" height="12" rx="1.5" />
+  
+  <!-- Luces frontales -->
+  <circle class="tren-luz" cx="24" cy="42" r="2.2" />
+  <circle class="tren-luz" cx="40" cy="42" r="2.2" />
+  
+  <!-- Soportes y vía inferior -->
+  <line class="tren-linea" x1="25" y1="48" x2="25" y2="56" />
+  <line class="tren-linea" x1="39" y1="48" x2="39" y2="56" />
+  <line class="tren-linea" x1="12" y1="56" x2="52" y2="56" />
+</svg>
