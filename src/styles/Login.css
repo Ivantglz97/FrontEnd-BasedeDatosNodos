@@ -1,7 +1,7 @@
 /* Contenedor principal a pantalla completa apilado */
 .pagina-login {
   background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)), 
-              url('../assets/trenes.jpg') no-repeat center center/cover;
+              url('../assets/trenes2.jpg') no-repeat center center/cover;
   min-height: 100vh;
   width: 100%;
   display: flex;
