@@ -326,7 +326,7 @@ export default function Dashboard() {
       return (
         <div className="estado-centro" style={{ padding: "1.8rem 1rem" }}>
           <p className="ayuda-texto" style={{ margin: 0 }}>
-            El rango supera 24 h (~50 mil filas por día). Para cuidar la cuota de la API,{" "}
+            El rango supera 24 h (~50 mil filas por día). ,{" "}
             {descripcion} no se analiza automáticamente.
           </p>
           {rangoConsultado && (
@@ -494,7 +494,6 @@ export default function Dashboard() {
                 </ResponsiveContainer>
               </div>
             )}
-            <small className="aviso-unidad-gps">*Unidad por confirmar con el responsable de la API.</small>
           </div>
 
           {/* 2. Correctas vs Sin señal */}
